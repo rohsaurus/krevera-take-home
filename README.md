@@ -1,4 +1,5 @@
 
+
 # Krevera Fullstack Take Home
 
 ## Overview
@@ -6,13 +7,13 @@ A full-stack visualization dashboard for molding machine data. The application i
 
 ## Features
 - **Data Ingestion:** 
-	- Asynchronous ingestion of large JSON datasets into DynamoDB. Lambda function streams the JSON data from the website directly into the DynamoDB, reducing the amount of memory needed within the lambda function. It also utilized parallelism reduce processing time. 
+	- Asynchronous ingestion of large JSON datasets into DynamoDB. Lambda function streams the JSON data from the website directly into the DynamoDB, reducing the amount of memory needed within the lambda function. It also utilizes parallelism to reduce processing time. 
 - **Interactive Dashboard:**
     - Combined and Individual machine views.
     - Customizable plotting variables.
     - Zoom capabilities.
 - **Architecture:** Dockerized setup using LocalStack to emulate AWS services (Lambda, API Gateway, DynamoDB, and S3 buckets) locally.
-- **Backend and Frontend:** The backend was written in plain Python mainly utilizing the requests and ijson library, as well as boto3 which was available in the lambda environment. The frontend was built with React and Tailwinds CSS in TypeScript for its static type system. 
+- **Backend and Frontend:** The backend was written in plain Python mainly utilizing the requests and ijson library, as well as boto3 which was available in the lambda environment. The frontend was built with React and Tailwinds CSS in TypeScript.
 
 ## Prerequisites
 - Docker
